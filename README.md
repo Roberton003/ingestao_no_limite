@@ -1,3 +1,18 @@
+<div align="center">
+
+# ingestao_no_limite
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![DuckDB](https://img.shields.io/badge/DuckDB-Engine-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)](https://duckdb.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+<p><b>Pipeline de alta performance para ingestão massiva de dados com DuckDB.</b></p>
+
+<img src="docs/images/project-hero.svg" alt="ingestao_no_limite Hero Banner" width="760">
+
+</div>
+
 # ⚡ Ingestão no Limite: Um desafio para os engenheiros de dados "engenhocar" seus pipelines
 
 Seja bem-vindo ao **Ingestão no Limite**, o desafio de Engenharia de Dados focado em **eficiência extrema, código performático e FinOps**.
